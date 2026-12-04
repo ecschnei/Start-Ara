@@ -1,0 +1,6 @@
+{
+  "name": "MacroDeck",
+  "description": "Switch to your home screen, record key-press macros, and replay them with 'Hey Google, start' voice commands or export to Android and desktop automation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
